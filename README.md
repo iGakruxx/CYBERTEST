@@ -4,7 +4,7 @@
   <img src="public/assets/cybertest-logo.png" alt="Cybertest — By Gabriel Huertas" width="560">
 </p>
 
-Espacio de trabajo local y controlado por alcance para evaluaciones internas de seguridad autorizadas. Es un MVP sin dependencias externas que usa Node.js 20+ y sirve una interfaz con estética Liquid Glass inspirada en Apple.
+Espacio de trabajo local y controlado por alcance para evaluaciones internas de seguridad autorizadas. Es un MVP sin dependencias externas que usa Node.js 20+.
 
 ## Funcionalidades incluidas
 
